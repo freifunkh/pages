@@ -8,8 +8,6 @@ author = "Freifunk Hannover"
 default_language = "de"
 minify_html = true
 hard_link_static = true
-generate_sitemap = false
-generate_robots_txt = false
 
 [markdown]
 # Whether to do syntax highlighting
