@@ -1,6 +1,6 @@
-title = "Freifunk Hannover – Blog"
+title = "Freifunk Hannover – Wiki"
 description = "Freies WLAN in und um Hannover"
-base_url = "https://hannover.freifunk.net/blog/"
+base_url = "https://hannover.freifunk.net/pages/"
 compile_sass = true
 build_search_index = false
 generate_feeds = true
