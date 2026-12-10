@@ -1,6 +1,7 @@
 +++
-title = "Blog"
-sort_by = "date"
-template = "blog.html"
-page_template = "blog-page.html"
+title = "Pages"
+sort_by = "title"
+template = "pages.html"
+page_template = "page.html"
+in_search_index = true
 +++
