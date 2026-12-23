@@ -18,7 +18,7 @@ http://192.168.1.1
 
 # Expert Mode
 
-Über den Link "Erweiterte Einstellungen" in der rechten oberen Ecke gelangt man zum [[ExpertMode]].<br />Vorsicht: beim Wechsel in den Expertenmodus gehen alle Änderungen auf der Hauptseite verloren.<br />Daher ggf. erst mal die Einstellungen im Expertenmodus machen und dort jeweils "Speichern" drücken und dann erst die Änderungen auf der Hauptseite eintragen.
+Über den Link "Erweiterte Einstellungen" in der rechten oberen Ecke gelangt man zum [ExpertMode](../expertmode).<br />Vorsicht: beim Wechsel in den Expertenmodus gehen alle Änderungen auf der Hauptseite verloren.<br />Daher ggf. erst mal die Einstellungen im Expertenmodus machen und dort jeweils "Speichern" drücken und dann erst die Änderungen auf der Hauptseite eintragen.
 
 # Speichern / Abschließen
 
