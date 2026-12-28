@@ -6,11 +6,7 @@
 		<a href="..">&larr; zurück</a>
 	</p>
 
-	<h2>
-		{{ page.title }}
-		<small class="pages-dt">{{ page.date }}</small>
-		<small class="pages-dt">{{ page.authors | first }}</small>
-	</h2>
+	<h2>{{ page.title }}</h2>
 
 	{% if page.toc %}
 		<ul>
@@ -34,4 +30,6 @@
 	<div>
 		{{ page.content | safe }}
 	</div>
+
+	<p id="last-updated">(Zuletzt aktualisiert am {{ page.date }})</p>
 {% endblock content %}
