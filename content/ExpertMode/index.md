@@ -12,7 +12,7 @@ Wenn du den Router zum erstem Mal konfigurierst, kannst du oben rechts den Exper
 
 Bei einem fertig eingerichteten Freifunk-Router kann man nicht direkt die Konfigurationsseite öffnen. Das macht Sinn, denn nicht jeder Teilnehmer im Freifunk-Netz sollte die Einstellungen deines Routers ändern dürfen. Um Einstellungen zu ändern, muss der Router erst im Konfigurationsmodus neu gestartet werden.
 
-Halte dazu die Reset-Taste etwa 10 Sekunden lang gedrückt. Der Router startet nun im Konfigurationsmodus. Den Startvorgang kannst du anhand der blinkenden Lämpchen verfolgen. Es dauert etwa 60 Sekunden, bis die Konfigurationsseite erreichbar ist. Verbinde jetzt deinen Computer mit einem Netzwerkkabel an einen der gelben Ports auf dem Router. Zur Konfiguration des Routers öffnest du danach in deinem Browser die Adresse http://192.168.1.1.
+Halte dazu die Reset-Taste etwa 10 Sekunden lang gedrückt. Der Router startet nun im Konfigurationsmodus. Den Startvorgang kannst du anhand der blinkenden Lämpchen verfolgen. Es dauert etwa 60 Sekunden, bis die Konfigurationsseite erreichbar ist. Verbinde jetzt deinen Computer mit einem Netzwerkkabel an einen der gelben Ports auf dem Router. Zur Konfiguration des Routers öffnest du danach in deinem Browser die Adresse `http://192.168.1.1`.
 
 Du kannst alle Einstellungen ändern, die bereits während der ersten Einrichtung vorgenommen wurden. Darüber hinaus stehen nach Klick auf Expert Mode oben rechts weitere Konfigurationsmöglichkeiten zur Verfügung.
 
