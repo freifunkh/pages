@@ -22,3 +22,7 @@ jobs:
         run: |
           set -e
           ! grep -rni "\.\./" content/ --binary-files=without-match | grep -v scaledimg
+      - name: Verify no uncoded URL
+        run: |
+          set -e
+          ! grep -rni "[[:blank:]][[:alnum:]]+://[^[:blank:]]+" content/ --binary-files=without-match
