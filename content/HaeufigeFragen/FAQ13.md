@@ -6,4 +6,4 @@ title = "Ich habe einen Ubiquiti Unifi AC Router, der nur herstellersignierte Fi
 
 Es ist komplizierter...
 
-Siehe [UbiquitiUnifiACFlashen](@/UbiquitiUnifiAcFlashen.md).
+Siehe [UbiquitiUnifiACFlashen](@/UbiquitiUnifiACFlashen.md).
