@@ -4,7 +4,7 @@ date = 2025-03-27
 title = "Impressum"
 +++
 
-**Kontaktmöglichkeiten findest du [hier](../kontakt/).**
+**Kontaktmöglichkeiten findest du [hier](@/Kontakt.md).**
 
 
 Freifunk Hannover\
