@@ -12,7 +12,7 @@ Um in den Config-Mode zu gelangen, muss der Router sich im normalen Betriebsmodu
 
 http://192.168.1.1
 
-![Einrichtungs-Wizard](./../ConfigMode/Wizard.png)
+![Einrichtungs-Wizard](@/ConfigMode/Wizard.png)
 
 (Kann je nach Firmwareversion variieren.)
 
@@ -24,7 +24,7 @@ http://192.168.1.1
 
 Beim Betätigen des "Speichern" Buttons wird der Konfigurationsmodus beendet. Die folgende Seite wird angezeigt und der Router startet im Hintergrund wieder in den normalen Betriebsmodus.
 
-![](./../ConfigMode/Abschluss.png)
+![](@/ConfigMode/Abschluss.png)
 
 Der Schlüssel wird nur angezeigt, wenn man den Haken bei "Mesh-VPN" gesetzt hat und damit seinen Anschluß mit freigibt. Auch beim mehrmaligen Durchlaufen des Konfigurationsmodus bleibt der Schlüssel immer der gleiche. *Ein erneutes Einschicken ist nicht notwendig.*
 
