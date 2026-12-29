@@ -23,7 +23,7 @@ Förderverein für freie Netzwerke im Norden
 [Spendenkonto](http://fnorden.net/#donations)
 
 ## Kyberio GmbH
-{{ <scaledimg src="kyberio.png" alt="Logo kyberio" width="600px"/> }}
+{{ <scaledimg src="kyberio.svg" alt="Logo kyberio" width="600px"/> }}
 Managed Hosting - Cloud Hosting - Web Hosting
 
 [Kyberio](https://www.kyberio.com/)
