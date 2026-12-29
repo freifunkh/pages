@@ -14,3 +14,32 @@ code {
     font-size: 1.3em;
 }
 
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #bfbfbf;
+    font-weight: bold;
+    padding: 10px;
+    text-align: left;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+table th {
+    background-color: #bfbfbf;
+}
