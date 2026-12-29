@@ -8,7 +8,7 @@ title = "How to release"
 
 1. Releasenotes lesen
     - zum Beispiel [https://gluon.readthedocs.io](https://gluon.readthedocs.io/en/v2017.1.x/releases/v2017.1.2.html)
-2. eine Beta bauen ([https://github.com/freifunkh/site](https://github.com/freifunkh/site))
+2. eine Beta bauen (<https://github.com/freifunkh/site>)
     - gluon repo:
         - Commit-ID per git log checken
         - make update gemacht?
