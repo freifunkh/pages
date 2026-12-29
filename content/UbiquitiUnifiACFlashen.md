@@ -27,7 +27,7 @@ Dann muss eine alte Stock-Firmware (Februar 2017) per TFTP-Client geflashed werd
 
 ## 1.1 Firmware Downgrade per TFTP Client
 
-Dazu zunächst ältere Original-Firmware herunterladen: https://www.ubnt.com/download/unifi
+Dazu zunächst ältere Original-Firmware herunterladen: [https://www.ubnt.com/download/unifi](https://www.ubnt.com/download/unifi)
 
 1. Gerät auswählen
 1. Firmware mit Stand aus Februar 2017 herunterladen
@@ -54,7 +54,7 @@ Dann zurück zu *Schritt 1*
 
 #  Freifunk-Firmware herunterladen
 
-Unter https://hannover.freifunk.net/download/ für das jeweilige Modell suchen und es herunterladen.
+Unter [https://hannover.freifunk.net/download/](https://hannover.freifunk.net/download/) für das jeweilige Modell suchen und es herunterladen.
 
 Es gibt für die Unifi AC Reihe kein `factory` Image, sondern nur ein `sysupgrade` Image. In diesem Ausnahmefall ist diese zu nehmen.
 
@@ -101,7 +101,7 @@ Während dem Bootvorgang blinkt das Gerät weiß, wenn es dauerhaft weiß leucht
 
 Der Router ist nun im Config Mode, und unter `192.168.1.1` erreichbar. Er verteilt DHCP, damit dem Computer automatisch eine passende Adresse zugeteilt wird.
 
-Starte nun die Konfiguration: http://192.168.1.1/
+Starte nun die Konfiguration: [http://192.168.1.1/](http://192.168.1.1/)
 
 Wenn Schritt 8 nötig ist muss hier ein SSH Public-Key hinterlegt werden, siehe dazu <a href='https://wiki.darmstadt.freifunk.net/Shell-Zugang#SSH-Keypair_generieren' title='Shell-Zugang'>Shell-Zugang#SSH-Keypair_generieren</a>
 
