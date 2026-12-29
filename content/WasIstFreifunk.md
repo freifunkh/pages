@@ -20,7 +20,7 @@ Da es durch die [Störerhaftung](http://de.wikipedia.org/wiki/St%C3%B6rerhaftung
 Wir wollen im Gegenteil dazu ein Netzwerk bauen, bei dem jeder mitmachen kann. Da jeder selbst einen Freifunk-Router aufstellen kann, gehört das Netz quasi denen, die es auch benutzen. Da die Freifunk-Infrastruktur außerdem ausschließlich mit freier und quelloffener Software betrieben wird, kannst du dich mit Nachbar*innen vernetzen, ohne dabei auf Konzerne angewiesen zu sein (na ja, fast, wahrscheinlich wirst du deinen Freifunk-Router nicht selbst löten ;-) ).
 
 Freifunk basiert auf WLAN und ist ein sogenanntes [Mesh-Netz](http://de.wikipedia.org/wiki/Ad-hoc-Netz). Das bedeutet, dass jeder Freifunk-Router über Funk mit dem nächsten Freifunk-Router "spricht". Ein bisschen wie "Stille Post", aber mit weniger Fehlern. ;-)
-Mehr dazu gibt es unter [Technik](../technik).
+Mehr dazu gibt es unter [Technik](@/Technik.md).
 
 # Rechtliche Aspekte
 
@@ -30,6 +30,6 @@ Da der letzte Server in der Kette nicht in Deutschland, sondern im Ausland steht
 
 Wichtig ist zu beachten, dass die Verschlüsselung nur dem Umgehen der Störerhaftung dient. Trotzdem können andere mitlesen, was du im Netzwerk tust, solange du deine Verbindung nicht noch einmal extra verschlüsselst (z.B. durch [HTTPS](https://de.wikipedia.org/wiki/HTTPS)). Auch die Router untereinander kommunizieren unverschlüsselt.
 
-Mehr zur Sicherheit gibt es [hier](../sicherheitundanonymitaetimfreifunknetz).
+Mehr zur Sicherheit gibt es [hier](@/SicherheitUndAnonymitaetImFreifunkNetz.md).
 
 Das Transit der Daten innerhalb des Netzes ist durch das [Pico Peering Agreement](http://www.picopeer.net/PPA-de.shtml) geregelt. Dabei ist wichtig, dass sich Nutzer des Netzes angemessen und fair verhalten.
