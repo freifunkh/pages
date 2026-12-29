@@ -18,7 +18,7 @@ Wenn du einen Freifunk-Router betreiben willst, dann hast du zwei Möglichkeiten
 
 ## Was für einen Router brauche ich?
 
-Einen Router kannst du dir selber beim Händler deines Vertrauens kaufen. Achte dabei bitte darauf, dass dieser von unserer Freifunk-Firmware unterstützt wird. Empfehlungen und eine Übersicht über die gängigsten Modelle gibt es auf der Seite [Router](../router/). Die komplette Liste der unterstützten Router findest du im [Download-Bereich](https://hannover.freifunk.net/download/). **Bevor** du dir einen Router besorgst, musst auf jeden Fall überprüfen, ob eine Firmware für deinen Router existiert. Achte dabei auch auf die Revision! Von vielen Routern gibt es mehrere Revisionen, die zwar die gleiche Modellbezeichnung tragen und von außen absolut gleich aussehen, im inneren aber völlig andere Hardware benutzen. Achte beim Kauf daher auch darauf, ob das Modell in dieser Revision unterstützt wird.
+Einen Router kannst du dir selber beim Händler deines Vertrauens kaufen. Achte dabei bitte darauf, dass dieser von unserer Freifunk-Firmware unterstützt wird. Empfehlungen und eine Übersicht über die gängigsten Modelle gibt es auf der Seite [Router](@/Router.md). Die komplette Liste der unterstützten Router findest du im [Download-Bereich](https://hannover.freifunk.net/download/). **Bevor** du dir einen Router besorgst, musst auf jeden Fall überprüfen, ob eine Firmware für deinen Router existiert. Achte dabei auch auf die Revision! Von vielen Routern gibt es mehrere Revisionen, die zwar die gleiche Modellbezeichnung tragen und von außen absolut gleich aussehen, im inneren aber völlig andere Hardware benutzen. Achte beim Kauf daher auch darauf, ob das Modell in dieser Revision unterstützt wird.
 
 
 ## Zum eigenen Freifunk-Router in 3 Schritten
@@ -27,7 +27,7 @@ Ein wichtiger Teil des Freifunk-Projekts ist der [D.I.Y.](http://de.wikipedia.or
 
 In diesem Kapitel findest du eine Schritt-für-Schritt-Anleitung, an deren Ende ein funktionsfähiger Freifunk-Router stehen sollte. Zum Einrichten benötigst du nur einen Rechner (Notebook, PC) mit [Ethernet](http://de.wikipedia.org/wiki/Ethernet)-Schnittstelle ([hier](http://de.wikipedia.org/wiki/Datei:RJ-45-Stecker-und-Buechse.jpg) siehst du ein Bild des Steckers) und ein passendes Kabel, das normalerweise mit deinem Router mitgeliefert wird.
 
-Falls du Probleme bei der Einrichtung hast oder dich alleine nicht traust, schreibe uns eine Mail an [info@hannover.freifunk.net](mailto:info@hannover.freifunk.net) oder komme zu unserem nächsten [Treffen](Freifunk.Treffen). Wenn du den Router mitbringst, dann können wir dir gerne bei der Einrichtung helfen. Manchmal haben wir auch einige Router rumliegen, die wir gerne zum Selbstkostenpreis abgeben.
+Falls du Probleme bei der Einrichtung hast oder dich alleine nicht traust, schreibe uns eine Mail an [info@hannover.freifunk.net](mailto:info@hannover.freifunk.net) oder komme zu unserem nächsten [Treffen](@/Treffen.md). Wenn du den Router mitbringst, dann können wir dir gerne bei der Einrichtung helfen. Manchmal haben wir auch einige Router rumliegen, die wir gerne zum Selbstkostenpreis abgeben.
 
 Generell gilt Folgendes: Freifunk basiert auf dem offenen Router-Betriebssystem OpenWRT. Die unten stehende Anleitung ist ein Beispiel für eines von fast 200 Routermodellen. Da wir nicht für jeden Router eine eigene Anleitung schreiben können, geh im Zweifel bitte wie folgt vor: Suche dein Routermodell bei Google, gefolgt von dem Begriff OpenWRT. Die dortige Anleitung sollte für dein Modell funktionieren. Im günstigsten Fall hast du an Ende auf deinem Router erfolgreicht Openwrt installiert. Wenn du dich dann auf dem Router anmeldest, kannst du ein Firmwareupgrade auf Freifunk machen. Lade dazu dann die "Upgrade" Version der Freifunk Software herunter und gib sie bei Firmwareupgrade an.
 
@@ -49,7 +49,7 @@ Dann muss nur noch die Hardware-Version (z.B. v10) ausgewählt werden und schon 
 
 {{ <scaledimg src="Download2.png" alt="Auswahl der Hardware-Version"/> }}
 
-(Hier findest du weiterführende Informationen zur [Firmware](../firmware/))
+(Hier findest du weiterführende Informationen zur [Firmware](@/Firmware/index.md))
 
 Die Dateinamen haben folgende Struktur:
 
@@ -67,7 +67,7 @@ sagt also folgendes aus:
 
 Wenn keine Datei für dein Routermodell existiert, wird der Router leider aktuell gerade nicht von Freifunk Hannover unterstützt.
 
-An diese Stelle empfieht es sich, schon mal die [Koordinaten](../koordinatenermitteln) zu ermitteln, wo der Router nachher in der Karte angezeigt werden soll.
+An diese Stelle empfieht es sich, schon mal die [Koordinaten](@/KoordinatenErmitteln/index.md) zu ermitteln, wo der Router nachher in der Karte angezeigt werden soll.
 Da du im Schritt 2 den Rechner mit dem Router verbindest, hast du dort ggf. keine Internetverbindung mehr.
 
 
@@ -92,13 +92,13 @@ Nachdem die Firmware fertig eingespielt ist, startet der Router neu. Das ist dar
 
 ## Schritt 3: Freifunk-Firmware konfigurieren
 
-Die Konfiguration des Freifunk-Routers geschieht über den [Config-Mode](../configmode/). Nachdem du die Freifunk-Firmware geflasht hast, ist dieser automatisch aktiv.
+Die Konfiguration des Freifunk-Routers geschieht über den [Config-Mode](@/ConfigMode/index.md). Nachdem du die Freifunk-Firmware geflasht hast, ist dieser automatisch aktiv.
 
 Um zur Web-Oberfläche des Routers zu kommen, rufst du in deinem Browser einfach folgende Adresse auf: [http://192.168.1.1](http://192.168.1.1)
 
 {{ <scaledimg src="Konfig-Mode.png" alt="Config-Mode"/> }}
 
-Der Screenshot zeigt den Einrichtungsassistenten (Wizard). Hier können alle grundlegenden Einstellungen vorgenommen werden. Weitere Optionen gibt es im [Erweiterten Modus](../expertmode).
+Der Screenshot zeigt den Einrichtungsassistenten (Wizard). Hier können alle grundlegenden Einstellungen vorgenommen werden. Weitere Optionen gibt es im [Erweiterten Modus](@/ExpertMode/index.md).
 
 
 ###  Name dieses Knotens
@@ -125,7 +125,7 @@ Solltest du aber trotzdem eine Begrenzung eintragen wollen, setze den Haken  _Me
 ###  Knoten auf der Karte anzeigen (optional, empfohlen)
 
 
-Aktiviere diese Option, wenn du möchtest, dass dein Knoten auf unserer [Freifunk-Karte](https://hannover.freifunk.net/karte) angezeigt wird. Damit das klappt, müssen noch Längen- und Breitengrad eingetragen werden. Wie du die herausfinden kannst, ist unter [Koordinaten Ermitteln](../koordinatenermitteln/) beschrieben.
+Aktiviere diese Option, wenn du möchtest, dass dein Knoten auf unserer [Freifunk-Karte](https://hannover.freifunk.net/karte) angezeigt wird. Damit das klappt, müssen noch Längen- und Breitengrad eingetragen werden. Wie du die herausfinden kannst, ist unter [Koordinaten Ermitteln](@/KoordinatenErmitteln/index.md) beschrieben.
 
 Mit Hilfe der Karte können Nutzer sehen, wo überall sie Freifunk empfangen können. Da unser Netz zum Teil dadurch wächst, dass benachbarte Knoten sich über das WLAN verbinden ("vermaschen", engl. "meshing"), bietet sie einen guten Anhaltspunkt für Standorte für weitere Router. Die Angabe ist aber trotzdem freiwillig.
 
@@ -150,15 +150,15 @@ Unter dem Namen deines Freifunk-Routers wird eine längere Zeichenkette angezeig
 ###  fastd-Key bekanntgeben
 
 
-Um deinen Router für die VPN-Verbindung zu unseren Gateways freizuschalten, musst du den angezeigten Namen und den Schlüssel darunter per E-Mail an [keys@hannover.freifunk.net](mailto:keys@hannover.freifunk.net) schicken. Wenn du dir den Schlüssel nicht kopiert hast, kannst du ihn im [Expert-Mode](../expertmode/) im Menüpunkt Info unter "Öffentlicher VPN-Schlüssel" nachgucken.
+Um deinen Router für die VPN-Verbindung zu unseren Gateways freizuschalten, musst du den angezeigten Namen und den Schlüssel darunter per E-Mail an [keys@hannover.freifunk.net](mailto:keys@hannover.freifunk.net) schicken. Wenn du dir den Schlüssel nicht kopiert hast, kannst du ihn im [Expert-Mode](@/ExpertMode/index.md) im Menüpunkt Info unter "Öffentlicher VPN-Schlüssel" nachgucken.
 Du bekommst eine E-Mail wenn wir den Schlüssel auf unseren Servern eingetragen haben. Im Durchschnitt reagieren wir nach 3 Stunden und 20 Minuten (Stand Februar 2015). ;-)
 
 Dieser Schritt ist nicht nötig, wenn der Router keine eigene Internet Verbindung hat.
 Wenn dein Router also nur per Mesh Funktion mit einem anderen Router verbunden ist, braucht er keinen Schlüssel und du musst uns den auch nicht schicken. Der gesamte Internet Verkehr dieses Routers geht dann über den verbundenen (gemeshten) Router, der über eine eigene Internetverbindung verfügt.
 
-Falls du später einmal Änderungen an der Konfiguration machen willst, kannst du durch langes Drücken auf die WPS/Reset-Taste in den [Config-Mode](../configmode/) zurückkehren. Der Router startet dazu neu.
+Falls du später einmal Änderungen an der Konfiguration machen willst, kannst du durch langes Drücken auf die WPS/Reset-Taste in den [Config-Mode](@/ConfigMode/index.md) zurückkehren. Der Router startet dazu neu.
 
 ## Pico Peering Agreement
 
 
-Siehe [PPA](../ppa/)
+Siehe [PPA](@/PPA/index.md)
