@@ -11,8 +11,8 @@ Wenn Du das WLAN-Netz "hannover.freifunk.net" in Deinem Telefon hinterlegt hast,
 
 # Möglichkeit 2
 
-Du möchtest einen eigenen Freifunk-Knoten bei Dir aufstellen (und ggf. Deinen Internetanschluß mit Deinen Nachbar teilen). Super. Eine Anleitung mit den ersten Schritten sowie eine Auswahl an unterstützten Geräten findest Du auf der Seite [Router einrichten](../routereinrichten/).
+Du möchtest einen eigenen Freifunk-Knoten bei Dir aufstellen (und ggf. Deinen Internetanschluß mit Deinen Nachbar teilen). Super. Eine Anleitung mit den ersten Schritten sowie eine Auswahl an unterstützten Geräten findest Du auf der Seite [Router einrichten](@/RouterEinrichten/index.md).
 
 # Möglichkeit 3
 
-Du bist von der Idee begeistert und möchtest das Projekt unterstützen. Dann schau auf der Seite [Freifunk als Mitmachprojekt](../freifunkalsmitmachprojekt/) vorbei.
+Du bist von der Idee begeistert und möchtest das Projekt unterstützen. Dann schau auf der Seite [Freifunk als Mitmachprojekt](@/FreifunkAlsMitmachprojekt/index.md) vorbei.

@@ -10,4 +10,4 @@ Wenn bereits ältere Revisionen eines Gerätes unterstützt werden, ist die Wahr
 
 Manchmal ändern Hersteller von einer Revision zur nächsten aber das grundlegende Design eines Gerätes. Es besteht also keine Garantie, dass Revision Y Deines Gerätes je unterstützt wird.
 
-Technisch versierte Menschen können die laufende Entwicklung im deutschlandweiten [Freifunk-Forum](https://forum.freifunk.net/) mitverfolgen. Erste experimentelle Versionen für neue Hardware erscheinen zuerst in den sog. nightly-Builds auf unserem [Buildserver](https://build.ffh.zone/) (siehe [Firmware](Firmware#stable_47_beta_47_nightly) -&gt; stable/beta/nightly). Diese Versionen sind in der Regel nicht für Laien gedacht und sind nicht für den Produktiveinsatz vorgesehen.
+Technisch versierte Menschen können die laufende Entwicklung im deutschlandweiten [Freifunk-Forum](https://forum.freifunk.net/) mitverfolgen. Erste experimentelle Versionen für neue Hardware erscheinen zuerst in den sog. nightly-Builds auf unserem [Buildserver](https://build.ffh.zone/). Diese Versionen sind in der Regel nicht für Laien gedacht und sind nicht für den Produktiveinsatz vorgesehen.
