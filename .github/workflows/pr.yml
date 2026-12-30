@@ -12,17 +12,18 @@ jobs:
         with:
           tool: zola@0.23.6
       - uses: actions/checkout@v7
+      - uses: extractions/setup-just@v4
       - name: Build
-        run: zola build
+        run: just build
       - name: Verify no old link syntax
         run: |
           set -e
-          ! grep -rni "\[\[" content/ --binary-files=without-match
+          just verify-no-old-link-syntax
       - name: Verify no directory traversal
         run: |
           set -e
-          ! grep -rni "\.\./" content/ --binary-files=without-match | grep -v scaledimg
+          just verify-no-directory-traversal
       - name: Verify no uncoded URL
         run: |
           set -e
-          ! grep -rni "[[:blank:]][[:alnum:]]+://[^[:blank:]]+" content/ --binary-files=without-match
+          just verify-no-uncoded-url
