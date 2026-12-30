@@ -101,7 +101,7 @@ Während dem Bootvorgang blinkt das Gerät weiß, wenn es dauerhaft weiß leucht
 
 Der Router ist nun im Config Mode, und unter `192.168.1.1` erreichbar. Er verteilt DHCP, damit dem Computer automatisch eine passende Adresse zugeteilt wird.
 
-Starte nun die Konfiguration: [http://192.168.1.1/](http://192.168.1.1/)
+Starte nun die Konfiguration: <http://192.168.1.1/>
 
 Wenn Schritt 8 nötig ist muss hier ein SSH Public-Key hinterlegt werden, siehe dazu <a href='https://wiki.darmstadt.freifunk.net/Shell-Zugang#SSH-Keypair_generieren' title='Shell-Zugang'>Shell-Zugang#SSH-Keypair_generieren</a>
 
