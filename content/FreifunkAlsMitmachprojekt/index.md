@@ -4,7 +4,11 @@ date = 2018-05-17
 title = "Freifunk als Mitmachprojekt"
 +++
 
-Freifunk ist ein Projekt, das von Bürgern für Bürger ist. Es geht einerseits darum, seine Infrastruktur mit anderen zu teilen, aber auch darum, sein Wissen, seine Expertise und sein Know-How zu teilen. Es gibt in letzter Zeit viele Diskussionen darüber, ob Freifunk den Zweck der Gemeinnützigkeit erfüllt. Hinter Freifunk steckt mehr Arbeit, als einfach irgendwo einen Router aufzustellen und dann purzelt da irgendwie Internet heraus. Wer hätte es gedacht? Wir haben ein vielfältiges Spektrum an Arbeiten, die verrichtet werden wollen. Da wir ein Projekt sind, das von seiner Natur aus - zugegebermaßen - eher technisch Begeisterte anspricht, sind viele der Arbeiten sehr technisch. Das liegt aber weniger daran, dass es keine designerischen, kreativen oder politischen Aufgaben gibt, sondern mehr daran, dass wir wohl doch alle gerne das machen, was wir am besten können. Da bleibt gerne mal die politische Arbeit oder das Design einer neuen Webseite links liegen. Wir versuchen jedoch immer unser Spektrum  zu erweitern und machen das bisher (wie ich finde) auch ganz gut. Aber es gibt immer Dinge zu tun. Freifunk kann nur funktionieren, wenn sich Menschen engagieren.
+Freifunk ist ein Projekt, von Bürger:innen für Bürger:innen. Es geht einerseits darum, seine Infrastruktur mit anderen zu teilen, aber auch darum, sein Wissen, seine Expertise und sein Know-How zu teilen.
+
+Es gibt in letzter Zeit viele Diskussionen darüber, ob Freifunk den Zweck der Gemeinnützigkeit erfüllt. Hinter Freifunk steckt mehr Arbeit, als einfach irgendwo einen Router aufzustellen und dann purzelt da irgendwie Internet heraus.
+
+Wer hätte es gedacht? Wir haben ein vielfältiges Spektrum an Arbeiten, die verrichtet werden wollen. Da wir ein Projekt sind, das von seiner Natur aus - zugegebermaßen - eher technisch Begeisterte anspricht, sind viele der Arbeiten sehr technisch. Das liegt aber weniger daran, dass es keine designerischen, kreativen oder politischen Aufgaben gibt, sondern mehr daran, dass wir wohl doch alle gerne das machen, was wir am besten können. Da bleibt gerne mal die politische Arbeit oder das Design einer neuen Webseite links liegen. Wir versuchen jedoch immer unser Spektrum  zu erweitern und machen das bisher (wie ich finde) auch ganz gut. Aber es gibt immer Dinge zu tun. Freifunk kann nur funktionieren, wenn sich Menschen engagieren.
 
 **Deshalb brauchen wir Dich.**
 
@@ -95,7 +99,6 @@ Da wir hier in einem kleineren Team von Menschen arbeiten, die die Server bereit
 Warum der ganze Aufriss? Mit der Zeit sammelt sich einfach eine Menge an Konfiguration, die ein Einzelner nicht mehr überblicken kann. Außerdem besitzen wir mehrere Server, wo Aufgaben und Jobs auch mal von einem System auf ein anderes migriert werden wollen. Nicht sicher ist, ob Ansible da die beste Lösung ist. Es ist aber nun mal unsere Lösung.
 
 Was wir so an Software nebenbei einsetzen:
-- Foswiki
 - Meshviewer (unsere Karte)
 - Freifunk Firmware Downloader (gluon-firmware-wizard)
 - Yanic (Backend für unsere Freifunk Karte)
@@ -131,7 +134,7 @@ Was kannst du tun:
 - Experimentier mit dem Routing-Protokoll "babel". Es ist sehr leicht zu bedienen und stellt eventuell die Zukunft unserer Firmware da.
 - Baue ein Mesh mit LEDE oder OpenWRT und beispielsweise USB-WLAN-Karten auf.
 - Helfe bei dem Subprojekt von Gluon, das die Skalierungsprobleme vom batman-adv Protokoll durch babel beheben will.
-- Lerne die Technologien des Internets im DN42 kennen: https://dn42.eu/Home
+- Lerne die Technologien des Internets im DN42 kennen: <https://dn42.eu/Home>
 
 
 ### Du bist ein Cafebetreiber, der Freifunk zwar toll findet, aber zu wenig Zeit hat, selbst etwas zu tun?
@@ -142,4 +145,4 @@ Deine Gäste werden es dir danken.
 
 - Informiere deine Gäste über dein Freifunk Angebot
 - Sprich mit anderen Gastronomiebetreibern aus deinem Bekanntenkreis und erkläre Ihnen, was Freifunk ist und wie einfach es einzurichten ist
-- Leg Freifunk Flyer oder Aufkleber bei dir aus (bei uns erhältlich)
+- Leg Freifunk-Flyer oder -Aufkleber bei dir aus (bei uns erhältlich)
