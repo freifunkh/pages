@@ -14,7 +14,7 @@ Wenn - warum auch immer, zB nur die Koordinaten ausgetragen wurden, wird der Kno
 Die rote Farbe zeigt an, dass der Knoten zur Zeit als offline betrachtet wird, Dies kann auf eine fehlende Verbindung des Knotens mit dem Internet hindeuten.
 - wenn der Knoten selbst am Internet hängen (sollte)
 - auf der [RouterStatusseite](@/RouterStatusseite/index.md) prüfen, ob der Knoten mit einem Supernode (sn01..sn10) verbunden ist
-- im [ConfigMode](@/ConfigMode.md) überprüfen, ob das Mesh-VPN (Internetverbindung teilen) aktiviert ist
+- im [ConfigMode](@/ConfigMode/index.md) überprüfen, ob das Mesh-VPN (Internetverbindung teilen) aktiviert ist
 - ggf. einmal alle Kabel überprüfen, ob sie am richtigen Anschluss stecken
 - ggf. Firewalls oder Gastmodi des Internet-gebenden Routers prüfen
 - wenn der Knoten per (Funk) Mesh seine Internetverbindung bekommt
